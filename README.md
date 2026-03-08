@@ -56,3 +56,7 @@ This will:
 5. Edit the list directly in the right panel at any time
 
 
+## TODO
+- [ ] Fix slowness, context to big? 
+  - [ ] Only provide past trips when asked.
+  - [ ] Clear context occasionally? 
